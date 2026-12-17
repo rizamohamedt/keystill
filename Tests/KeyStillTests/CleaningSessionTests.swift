@@ -134,4 +134,23 @@ struct CleaningSessionTests {
         session.back()
         #expect(session.phase == .ready)
     }
+
+    @Test func reopeningKeepsOnlyTheChosenTimer() throws {
+        let name = "KeyStillTests." + UUID().uuidString
+        let defaults = try #require(UserDefaults(suiteName: name))
+        defer { defaults.removePersistentDomain(forName: name) }
+        defaults.set(999, forKey: "seconds")
+        let first = CleaningSession(filter: filter, defaults: defaults)
+        #expect(first.duration == .full)
+        first.choose(.short)
+        first.start()
+        first.choose(.minute)
+        first.shutdown()
+
+        let next = CleaningSession(filter: filter, defaults: defaults)
+        #expect(next.duration == .short)
+        #expect(next.phase == .ready)
+        #expect(next.secondsLeft == 0)
+        #expect(filter.starts == [30])
+    }
 }
