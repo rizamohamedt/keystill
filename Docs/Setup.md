@@ -1,6 +1,8 @@
-# Set up KeyStill
+# How to disable your Mac keyboard for cleaning
 
-[Download KeyStill.dmg](https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg) for macOS 14 or later. One file works on both Apple silicon and Intel Macs. You can download it without a GitHub account.
+KeyStill temporarily blocks typing on your MacBook and any connected keyboards. Your mouse and trackpad keep working, so you can stop the timer with one click. You can leave your Mac on and your apps open.
+
+[Download KeyStill.dmg](https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg) for macOS 14 or later. The same download works on Apple silicon and Intel Macs.
 
 ## 1. Install the app
 
@@ -24,7 +26,18 @@ Look for the keyboard icon at the top of the screen. Click it if the controls ar
 
 Click **Stop** with the mouse or trackpad to restore typing immediately. Otherwise, the timer restores it for you. Even during cleaning, avoid the power button, the lock key and Touch ID.
 
-## If something gets in the way
+## Common questions
+
+**Can I disable just the built-in MacBook keyboard?**<br>
+KeyStill pauses all keyboards in your current macOS session. You can’t use an external keyboard to type while the built-in keyboard is paused.
+
+**Will cleaning the keyboard lock my screen?**<br>
+Ordinary shortcuts are blocked, but the power button, Touch ID and dedicated lock keys can still lock the screen. Avoid pressing them.
+
+**How do I unlock the keyboard without typing?**<br>
+Click **Stop** on the floating bar or right-click the menu bar lock and choose **Stop Cleaning**. If you can’t reach either control, the timer expires within two minutes.
+
+## Troubleshooting
 
 | What you see | What to do |
 | --- | --- |
@@ -32,7 +45,6 @@ Click **Stop** with the mouse or trackpad to restore typing immediately. Otherwi
 | No Dock icon | KeyStill lives in the menu bar. Reopen it from Applications to bring the controls back. |
 | The permission message keeps coming back | Quit KeyStill from the menu bar. Remove the old KeyStill entry from Accessibility with **–**, add the copy in Applications with **+**, then reopen KeyStill. |
 | Secure Input is active | Leave the password field or app using Secure Input, then try again. |
-| You want to leave early | Click **Stop** or right-click the menu bar lock and choose **Stop Cleaning**. A session lasts at most two minutes. |
 
 ## Menu bar controls
 

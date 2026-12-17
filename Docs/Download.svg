@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="252" height="48" viewBox="0 0 252 48" role="img" aria-labelledby="title">
-  <title id="title">Download for macOS</title>
+  <title id="title">download for macos</title>
   <defs>
     <linearGradient id="blue" x2="0%" y2="100%">
       <stop stop-color="#1679ee"/>
@@ -10,5 +10,5 @@
   <g fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 14v13m-5-5 5 5 5-5m-13 5v3q0 2 2 2h12q2 0 2-2v-3"/>
   </g>
-  <text x="53" y="30" fill="white" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">Download for macOS</text>
+  <text x="53" y="30" fill="white" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600">download for macos</text>
 </svg>

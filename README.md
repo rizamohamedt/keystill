@@ -1,32 +1,63 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Docs/KeyStill-Dark.png">
-  <img src="Docs/KeyStill-Light.png" width="100%" alt="KeyStill. Pause your keyboard for a quick clean.">
-</picture>
-
 <p align="center">
-  <a href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><img src="Docs/Download.svg" width="235" alt="Download KeyStill for macOS"></a>
-  <br>
-  <sub>macOS 14 or later &nbsp; · &nbsp; Apple silicon and Intel &nbsp; · &nbsp; <a href="https://github.com/rizamohamedt/keystill/releases/latest">Release notes</a></sub>
+  <img src="Docs/Logo.png" width="116" height="116" alt="keystill app icon">
 </p>
 
-KeyStill lives in your Mac’s menu bar. Pause typing for **30 seconds, 1 minute, or 2 minutes**. Your mouse and trackpad stay active, so you can stop early with one click.
+<h1 align="center">keystill</h1>
 
-### Quick start
+<p align="center">
+  a free mac keyboard cleaner that lives in your menu bar.<br>
+  pause typing for 30 seconds, 1 minute, or 2 minutes. your mouse and trackpad stay active.
+</p>
 
-1. Open the disk image and drag **KeyStill** to **Applications**.
-2. Launch KeyStill, click **Start**, and allow **Accessibility** when prompted.
-3. Pick a timer and click **Start**. Wait for **Keyboard paused** before wiping the keys.
+<p align="center">
+  <a href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><img src="Docs/Download.svg" width="230" alt="download keystill for macos"></a>
+  <br>
+  <sub>macos 14+ &nbsp; · &nbsp; apple silicon and intel &nbsp; · &nbsp; <a href="https://github.com/rizamohamedt/keystill/releases/latest">release notes</a></sub>
+</p>
 
-Avoid Touch ID, power, and lock keys. They can still lock your Mac.
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="Docs/Ready.png">
+    <img src="Docs/KeyStill.gif" width="408" alt="choosing a 30-second timer, watching the countdown, and restoring the keyboard early">
+  </picture>
+</p>
 
-> The download isn’t notarized by Apple. If macOS blocks the first launch, follow the [illustrated setup guide](Docs/Setup.md).
+### quick start
+
+1. open the disk image, drag keystill to applications, and launch it from there.
+2. click **start** → **open settings** and enable keystill under **accessibility**.
+3. choose a timer and click **start** again. wait for **keyboard paused** before cleaning.
+
+click **stop** to type again, or let the timer run out. avoid touch id, power, and lock keys. they can still lock your mac.
+
+> the download isn’t notarized by apple. if macos blocks it, see the [illustrated setup guide](Docs/Setup.md).
+
+### how it works
+
+a [core graphics event tap](Sources/KeyStill/KeyboardFilter.swift) blocks key presses, releases, and modifier changes on built-in and external keyboards. it checks the deadline on every event, so a delayed countdown can’t extend the pause. keystill never logs keystrokes or sends data over the network.
+
+the [swiftui controls](Sources/KeyStill/Controls.swift) use liquid glass on macos 26 and system materials on earlier versions. the keycap reacts to a press without knowing which key you touched.
+
+### build your own
+
+use xcode 26 with swift 6.2 or later. no third-party dependencies are required.
+
+```sh
+git clone https://github.com/rizamohamedt/keystill.git
+cd keystill
+swift test
+./Scripts/package.sh --app-only
+open dist/KeyStill.app
+```
+
+to build the universal app and a disk image, run `./Scripts/package.sh` without the flag.
 
 ---
 
 <p align="center">
-  <a href="Docs/KeyStill.gif">Watch demo</a> &nbsp; · &nbsp;
-  <a href="Docs/Setup.md">Setup</a> &nbsp; · &nbsp;
-  <a href="Docs/Privacy.md">Privacy</a> &nbsp; · &nbsp;
-  <a href="Docs/Development.md">Build from source</a> &nbsp; · &nbsp;
-  <a href="LICENSE">MIT license</a>
+  <a href="Docs/Setup.md">setup &amp; troubleshooting</a> &nbsp; · &nbsp;
+  <a href="Docs/Privacy.md">privacy</a> &nbsp; · &nbsp;
+  <a href="Docs/Development.md">development</a> &nbsp; · &nbsp;
+  <a href="https://github.com/rizamohamedt/keystill/issues/new?template=bug.yml">report a bug</a> &nbsp; · &nbsp;
+  <a href="LICENSE">mit license</a>
 </p>
