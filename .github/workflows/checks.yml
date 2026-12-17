@@ -21,6 +21,13 @@ jobs:
           persist-credentials: false
       - name: Test session and filter behavior
         run: swift test
+      - name: Verify the app-only build from the readme
+        run: |
+          ./Scripts/package.sh --app-only
+          test -x dist/KeyStill.app/Contents/MacOS/KeyStill
+          test ! -e dist/KeyStill.dmg
+          test ! -e dist/KeyStill.dmg.sha256
+          codesign --verify --all-architectures --strict dist/KeyStill.app
       - name: Build universal app and verify disk image
         run: ./Scripts/package.sh
       - name: Check the public download

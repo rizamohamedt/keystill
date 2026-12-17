@@ -1,7 +1,18 @@
 #!/bin/bash
-# Build a local universal app and a drag-to-install disk image.
+# Build a universal app, optionally skipping the drag-to-install disk image.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+
+usage() {
+    echo "usage: ./Scripts/package.sh [--app-only]"
+}
+if [[ $# -gt 1 ]]; then usage >&2; exit 64; fi
+case "${1:-}" in
+    "") app_only=false ;;
+    --app-only) app_only=true ;;
+    --help|-h) usage; exit 0 ;;
+    *) usage >&2; exit 64 ;;
+esac
 
 build=(-c release --arch arm64 --arch x86_64)
 xcrun swift build "${build[@]}" --product KeyStill
@@ -25,6 +36,17 @@ xcrun actool "$PWD/Resources/KeyStill.icon" --compile "$app/Contents/Resources" 
 install -m 644 Resources/KeyStill.icns LICENSE "$app/Contents/Resources/"
 codesign --force --sign - --timestamp=none --options runtime "$app"
 codesign --verify --all-architectures --strict "$app"
+
+publish_app() {
+    if [[ -e dist/KeyStill.app ]]; then mv dist/KeyStill.app "$stage/previous.app"; fi
+    mv "$app" dist/
+    echo "Built dist/KeyStill.app"
+}
+
+if "$app_only"; then
+    publish_app
+    exit 0
+fi
 
 # dmgbuild lays out Finder icons without requiring Apple Events permission.
 if command -v dmgbuild >/dev/null; then
@@ -52,6 +74,6 @@ else
 fi
 ./Scripts/check-image.sh "$image"
 
-rm -rf dist/KeyStill.app
-mv -f "$app" "$image" dist/
+publish_app
+mv -f "$image" dist/
 (cd dist && shasum -a 256 KeyStill.dmg | tee KeyStill.dmg.sha256)

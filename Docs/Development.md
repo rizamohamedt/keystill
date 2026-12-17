@@ -6,10 +6,19 @@ Use Xcode 26 with the macOS 26 SDK and Swift 6.2 or later. The app has no third-
 git clone https://github.com/rizamohamedt/keystill.git
 cd keystill
 swift test
-./Scripts/package.sh
+./Scripts/package.sh --app-only
+open dist/KeyStill.app
 ```
 
-The tests exercise the real filtering rules and simulate sessions without disabling your keyboard or asking for permissions. The script builds a universal app in `dist/KeyStill.app` and verifies `dist/KeyStill.dmg`. Install `dmgbuild` 1.6.5 if you want the illustrated installer layout. Without it the script uses macOS’s built-in disk image tools.
+The tests exercise the filtering rules and simulate sessions without disabling your keyboard or requesting permissions. The app-only build includes both Apple silicon and Intel binaries, bundles the icons and verifies the ad hoc signature. It leaves existing disk images and checksums untouched.
+
+To keep using your build, move the app to Applications before granting [Accessibility access](Setup.md#2-enable-accessibility-once). After rebuilding, macOS may ask you to grant access again.
+
+## Build a disk image
+
+Run `./Scripts/package.sh` to build the app and verify `dist/KeyStill.dmg`. Install `dmgbuild` 1.6.5 for the illustrated installer layout. Without it, the script uses macOS’s built-in disk image tools.
+
+## App icon
 
 The layered [Icon Composer file](../Resources/KeyStill.icon) ships with the project. Run `swift Scripts/DrawIcon.swift` from the repository root to regenerate the artwork.
 
