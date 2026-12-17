@@ -1,0 +1,32 @@
+name: Something went wrong
+description: Report a problem with installation or keyboard cleaning.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For first launch or permission problems, try the [setup guide](https://github.com/rizamohamedt/keystill/blob/main/Docs/Setup.md).
+        Reports are public. Remove private information from screenshots and logs.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Download or installation
+        - Accessibility settings
+        - Menu bar or floating controls
+        - Pausing or restoring keyboard input
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: KeyStill version, macOS version and keyboard
+      placeholder: KeyStill 1.0, macOS 26, built-in MacBook keyboard
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Include the steps, what you expected, and what you saw instead.
+    validations:
+      required: true

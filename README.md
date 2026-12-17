@@ -68,6 +68,6 @@ The layered [Icon Composer file](Resources/KeyStill.icon) ships with the project
 
 ## Contributing
 
-[Report a bug](https://github.com/rizamohamedt/keystill/issues/new) with your macOS version, Mac model, keyboard type, and the steps to reproduce it. For filter changes, include a test that covers when keyboard input resumes.
+[Report a bug](https://github.com/rizamohamedt/keystill/issues/new?template=bug.yml) with your macOS version, Mac model, keyboard type, and the steps to reproduce it. For filter changes, include a test that covers when keyboard input resumes.
 
 [MIT license](LICENSE)
