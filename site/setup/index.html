@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Disable Your Mac Keyboard for Cleaning | KeyStill</title>
+  <meta name="description" content="Install KeyStill, enable Accessibility and temporarily lock your MacBook or external keyboard for cleaning. Learn how to restore typing with your mouse or trackpad.">
+  <link rel="canonical" href="https://rizamohamedt.github.io/keystill/setup/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KeyStill">
+  <meta property="og:title" content="How to disable your Mac keyboard for cleaning">
+  <meta property="og:description" content="Set up KeyStill and pause keyboard input for a quick clean with the trackpad still active.">
+  <meta property="og:url" content="https://rizamohamedt.github.io/keystill/setup/">
+  <meta property="og:image" content="https://rizamohamedt.github.io/keystill/assets/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" sizes="128x128" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/touch-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "How to disable your Mac keyboard for cleaning",
+    "image": "https://rizamohamedt.github.io/keystill/assets/ready.webp",
+    "mainEntityOfPage": "https://rizamohamedt.github.io/keystill/setup/",
+    "about": {"@id":"https://rizamohamedt.github.io/keystill/#app"},
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="../" aria-label="KeyStill home"><img src="../assets/icon.png" alt="" width="42" height="42">KeyStill</a>
+      <a href="../#demo" class="nav-demo">How it works</a>
+      <a href="./" aria-current="page">Setup</a>
+      <a href="../#faq">FAQ</a>
+      <a class="source" href="https://github.com/rizamohamedt/keystill" aria-label="KeyStill on GitHub"><svg aria-hidden="true"><use href="../assets/icons.svg#github"/></svg><span>GitHub</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="article wrap">
+      <p class="eyebrow">KeyStill setup guide</p>
+      <h1>How to disable your Mac keyboard for cleaning</h1>
+      <p>KeyStill pauses your MacBook keyboard and connected external keyboards for up to two minutes. Your mouse and trackpad stay active so you can restore typing at any time.</p>
+      <a class="download" href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><svg aria-hidden="true"><use href="../assets/icons.svg#download"/></svg>Download for Mac</a>
+      <section id="first-launch">
+        <h2>1. Install KeyStill</h2>
+        <p>Open <strong>KeyStill.dmg</strong> in Downloads. Drag the blue K into <strong>Applications</strong>, eject the disk image and open KeyStill from Applications. Look for the keyboard in the menu bar at the top of your screen.</p>
+        <aside>
+          <h3>If macOS can’t verify the developer</h3>
+          <p>The download is ad hoc signed and hasn’t been notarized by Apple. Review <a href="https://support.apple.com/en-us/102445">Apple’s guidance</a> before continuing. If you trust the app, dismiss the alert, open <strong>System Settings → Privacy &amp; Security</strong> and find the message about KeyStill. Click <strong>Open Anyway</strong> and confirm.</p>
+          <p>Prefer to compile it yourself? <a href="https://github.com/rizamohamedt/keystill#build-your-own">Build from source</a>.</p>
+        </aside>
+      </section>
+      <section id="accessibility">
+        <h2>2. Allow keyboard blocking</h2>
+        <p>Click <strong>Start</strong>, then <strong>Open Settings</strong>. In <strong>Privacy &amp; Security → Accessibility</strong>, turn on KeyStill. If it’s missing, use the <strong>+</strong> button to add it from Applications.</p>
+        <img loading="lazy" src="../assets/access.webp" width="816" height="520" alt="KeyStill’s first-launch panel with Open Settings and Back">
+        <p>This permission lets the app block keyboard input before it reaches other apps. KeyStill doesn’t log what you type. You can revoke access in the same settings pane.</p>
+      </section>
+      <section id="start">
+        <h2>3. Choose how long to pause</h2>
+        <p>Click the menu bar keyboard to show the controls. Choose <strong>30 seconds</strong>, <strong>1 minute</strong> or <strong>2 minutes</strong>, then click <strong>Start</strong>. Wait for “Keyboard paused” before cleaning.</p>
+        <img loading="lazy" src="../assets/cleaning.webp" width="816" height="400" alt="Keyboard paused with 28 seconds left and a Stop button">
+        <p><strong>Avoid Touch ID, power and lock keys.</strong> They can still lock your Mac. The timer ends automatically. To finish sooner, click <strong>Stop</strong> or right-click the menu bar lock and choose <strong>Stop Cleaning</strong>.</p>
+      </section>
+      <section id="help">
+        <h2>Troubleshooting</h2>
+        <details>
+          <summary>I can’t find the app in the Dock.</summary>
+          <p>KeyStill lives in the menu bar. If the icon is hidden, reopen KeyStill from Applications to bring the controls back.</p>
+        </details>
+        <details>
+          <summary>The Accessibility prompt keeps coming back.</summary>
+          <p>Quit KeyStill from the menu bar. Remove the old KeyStill entry from Accessibility using the minus button. Add the current copy from Applications, then relaunch it.</p>
+        </details>
+        <details>
+          <summary>Why does KeyStill say Secure Input is active?</summary>
+          <p>A protected field can prevent reliable keyboard filtering. Leave the password field or app using Secure Input and try again.</p>
+        </details>
+        <details>
+          <summary>How do I uninstall KeyStill?</summary>
+          <p>Right-click the menu bar icon and quit. Remove KeyStill from Accessibility settings and move the app from Applications to the Trash.</p>
+        </details>
+        <a class="inline" href="https://github.com/rizamohamedt/keystill/issues/new?template=bug.yml">Report an issue <svg aria-hidden="true"><use href="../assets/icons.svg#arrow"/></svg></a>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">
+    <a class="foot-brand" href="../">KeyStill for Mac</a><a href="../#demo">Demo</a><a href="../#faq">FAQ</a><a href="https://github.com/rizamohamedt/keystill/releases">Releases</a><a href="https://github.com/rizamohamedt/keystill">GitHub</a>
+  </footer>
+</body>
+</html>

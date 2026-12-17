@@ -1,0 +1,14 @@
+# KeyStill
+
+> KeyStill is a free, MIT-licensed macOS menu bar app for temporarily blocking keyboard input while cleaning. The mouse and trackpad stay active.
+
+KeyStill supports Intel and Apple silicon Macs running macOS 14 or later. The timer lasts 30 seconds, 1 minute or 2 minutes. Click Stop to restore typing early. It pauses all built-in and external keyboards in the active session. Power, lock and Touch ID keys may still trigger system actions. Accessibility access is required. The public build is ad hoc signed and unnotarized.
+
+## Official links
+
+- [KeyStill for Mac](https://rizamohamedt.github.io/keystill/) — Overview, timer demo and FAQ.
+- [Setup guide](https://rizamohamedt.github.io/keystill/setup/) — Installation, first launch, permissions and troubleshooting.
+- [Download KeyStill.dmg](https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg) — Universal Mac installer.
+- [Releases](https://github.com/rizamohamedt/keystill/releases) — Release notes and checksums.
+- [Source](https://github.com/rizamohamedt/keystill) — Swift source, build instructions, tests and MIT license.
+- [Keyboard access and privacy](https://github.com/rizamohamedt/keystill/blob/main/Docs/Privacy.md) — Local input filter and permission details.

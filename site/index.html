@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeyStill — Free Keyboard Cleaner for Mac</title>
+  <meta name="description" content="Temporarily disable your MacBook or external keyboard for cleaning. KeyStill is a free, open-source menu bar app with a timer, automatic unlock and mouse control.">
+  <link rel="canonical" href="https://rizamohamedt.github.io/keystill/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KeyStill">
+  <meta property="og:title" content="KeyStill — Free keyboard cleaner for Mac">
+  <meta property="og:description" content="Pause typing while you clean your Mac keyboard. Your mouse and trackpad stay active.">
+  <meta property="og:url" content="https://rizamohamedt.github.io/keystill/">
+  <meta property="og:image" content="https://rizamohamedt.github.io/keystill/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KeyStill keyboard cleaner and timer controls for Mac">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://rizamohamedt.github.io/keystill/assets/share.png">
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://rizamohamedt.github.io/keystill/#app",
+    "name": "KeyStill",
+    "url": "https://rizamohamedt.github.io/keystill/",
+    "image": "https://rizamohamedt.github.io/keystill/assets/touch-icon.png",
+    "screenshot": "https://rizamohamedt.github.io/keystill/assets/ready.webp",
+    "description": "A free Mac menu bar app that temporarily disables keyboard input for cleaning while keeping the mouse and trackpad active.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS 14 or later",
+    "processorRequirements": "Apple silicon or Intel",
+    "softwareVersion": "1.0.0",
+    "downloadUrl": "https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg",
+    "releaseNotes": "https://github.com/rizamohamedt/keystill/releases/latest",
+    "license": "https://github.com/rizamohamedt/keystill/blob/main/LICENSE",
+    "sameAs": "https://github.com/rizamohamedt/keystill",
+    "isAccessibleForFree": true,
+    "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Main" class="wrap">
+      <a class="brand" href="./" aria-label="KeyStill home"><img src="assets/icon.png" alt="" width="42" height="42">KeyStill</a>
+      <a href="#demo" class="nav-demo">How it works</a>
+      <a href="setup/">Setup</a>
+      <a href="#faq">FAQ</a>
+      <a class="source" href="https://github.com/rizamohamedt/keystill" aria-label="KeyStill on GitHub"><svg aria-hidden="true"><use href="assets/icons.svg#github"/></svg><span>GitHub</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <img class="key-art" width="2021" height="778" fetchpriority="high" src="assets/keys.webp" srcset="assets/keys-small.webp 960w, assets/keys.webp 2021w" sizes="(max-width: 700px) 90vw, 560px" alt="A blue glass K key between white Command and sparkle keys">
+      <h1 id="headline">Clean keys. <span>Zero typos.</span></h1>
+      <p class="lead">KeyStill pauses your Mac keyboard while you clean it.<br class="wide"> Your mouse and trackpad keep working.</p>
+      <div class="actions">
+        <a class="download" href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><svg aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download for Mac</a>
+        <a class="try" href="#demo">Try the demo<svg aria-hidden="true"><use href="assets/icons.svg#play"/></svg></a>
+      </div>
+      <p class="compat">Free and open source <span>·</span> macOS 14+ <span>·</span> Apple silicon &amp; Intel</p>
+    </section>
+
+    <section class="demo wrap" id="demo" aria-labelledby="demo-title">
+      <div class="intro">
+        <p class="eyebrow">How it works</p>
+        <h2 id="demo-title">A pause in<br> your menu bar.</h2>
+        <p>Choose a timer and click <strong>Start</strong>. Typing resumes automatically when time runs out. Done early? Click <strong>Stop</strong> with your mouse or trackpad.</p>
+        <a class="inline" href="setup/">See the setup guide <svg aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+      </div>
+      <div class="desktop">
+        <div class="status" aria-hidden="true">
+          <span>KeyStill</span>
+          <svg><use href="assets/icons.svg#keyboard"/></svg><span id="menu-time"></span>
+          <svg><use href="assets/icons.svg#wifi"/></svg>
+          <svg><use href="assets/icons.svg#battery"/></svg>
+          <span>9:41 AM</span>
+        </div>
+        <div class="panel" data-state="idle" role="group" aria-label="Interactive KeyStill preview" hidden>
+          <div class="key" aria-hidden="true">
+            <b>K</b>
+            <svg class="locked"><use href="assets/icons.svg#lock"/></svg>
+            <svg class="restored"><use href="assets/icons.svg#check"/></svg>
+          </div>
+          <div class="panel-info">
+            <strong id="state" role="status">Clean keyboard</strong>
+            <div class="durations" role="group" aria-label="Choose demo duration">
+              <button type="button" data-sec="30" aria-pressed="true" aria-label="30 seconds">30s</button>
+              <button type="button" data-sec="60" aria-pressed="false" aria-label="1 minute">1m</button>
+              <button type="button" data-sec="120" aria-pressed="false" aria-label="2 minutes">2m</button>
+            </div>
+            <div class="remaining" hidden><time role="timer">0:30</time><progress max="30" value="30" aria-label="Time remaining"></progress></div>
+          </div>
+          <button class="start" type="button" aria-describedby="note">Start</button>
+        </div>
+        <noscript><img width="816" height="400" src="assets/ready.webp" alt="KeyStill timer with 30 second, 1 minute and 2 minute options"></noscript>
+        <p id="note">Preview only. Your keyboard stays active.</p>
+      </div>
+    </section>
+
+    <section class="questions wrap" id="faq" aria-labelledby="questions">
+      <h2 id="questions">Good to know.</h2>
+      <div class="answers">
+        <details>
+          <summary>How do I disable my Mac keyboard for cleaning?</summary>
+          <p>Open KeyStill from your menu bar, select 30 seconds, 1 minute or 2 minutes, and click Start. Wait for “Keyboard paused” before wiping the keys. The first time you use KeyStill, <a href="setup/">enable Accessibility access</a> and click Start again.</p>
+        </details>
+        <details>
+          <summary>Does it work with external keyboards?</summary>
+          <p>Yes. KeyStill pauses both the built-in MacBook keyboard and connected USB or Bluetooth keyboards. It affects every keyboard in the current session. The mouse and trackpad stay active.</p>
+        </details>
+        <details>
+          <summary>Can I stop the timer early?</summary>
+          <p>Click Stop on the floating bar or right-click the lock in the menu bar and choose Stop Cleaning. Quitting the app also restores typing.</p>
+        </details>
+        <details>
+          <summary>Are any keys still active?</summary>
+          <p>Keep clear of Touch ID, power and dedicated lock keys. macOS may handle them separately and lock your screen. If Secure Input is active, leave the password field and try again.</p>
+        </details>
+        <details>
+          <summary>Why does KeyStill need Accessibility access?</summary>
+          <p>macOS requires permission to intercept keys before they reach your apps. KeyStill uses a local event filter during cleaning. It never logs keystrokes or sends data over the network. You can <a href="https://github.com/rizamohamedt/keystill/blob/main/Sources/KeyStill/KeyboardFilter.swift">inspect the filter on GitHub</a>.</p>
+        </details>
+        <details>
+          <summary>Which Macs are supported?</summary>
+          <p>KeyStill is a free keyboard cleaner for Mac. It works on Apple silicon and Intel Macs running macOS 14 Sonoma or later. It uses native SwiftUI with Liquid Glass on macOS 26 and standard system materials on earlier versions.</p>
+        </details>
+        <details>
+          <summary>What if macOS can’t verify the developer?</summary>
+          <p>The free download is ad hoc signed and hasn’t been notarized by Apple. Read the <a href="setup/#first-launch">first-launch instructions</a> before opening it. You can also <a href="https://github.com/rizamohamedt/keystill#build-your-own">build KeyStill from source</a>.</p>
+        </details>
+      </div>
+    </section>
+    <div class="closing">
+      <img width="90" height="90" src="assets/touch-icon.png" alt="" loading="lazy">
+      <h2>Ready for a clean?</h2>
+      <a class="download" href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><svg aria-hidden="true"><use href="assets/icons.svg#download"/></svg>Download for Mac</a>
+      <p class="compat">KeyStill 1.0 <span>·</span> Free <span>·</span> <a href="setup/#first-launch">First launch help</a></p>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>KeyStill for Mac</span><a href="setup/">Setup guide</a><a href="https://github.com/rizamohamedt/keystill/releases">Releases</a><a href="https://github.com/rizamohamedt/keystill/issues">Support</a><a href="https://github.com/rizamohamedt/keystill">GitHub</a>
+  </footer>
+</body>
+</html>
