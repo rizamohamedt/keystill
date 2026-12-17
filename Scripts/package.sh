@@ -50,7 +50,7 @@ else
     ln -s /Applications "$stage/disk/Applications"
     hdiutil create -volname KeyStill -fs HFS+ -format UDZO -srcfolder "$stage/disk" "$image"
 fi
-hdiutil verify -quiet "$image"
+./Scripts/check-image.sh "$image"
 
 rm -rf dist/KeyStill.app
 mv -f "$app" "$image" dist/
