@@ -34,4 +34,10 @@ Click **Stop** with the mouse or trackpad to restore typing immediately. Otherwi
 | Secure Input is active | Leave the password field or app using Secure Input, then try again. |
 | You want to leave early | Click **Stop** or right-click the menu bar lock and choose **Stop Cleaning**. A session lasts at most two minutes. |
 
-[Back to KeyStill](../README.md)
+## Menu bar controls
+
+Drag the blue key to the top left, center, or right of a display. KeyStill remembers the position and timer. Hover to reveal the close button, or click the menu bar keyboard to hide the idle controls. Right-click the menu bar icon for positioning and quit options.
+
+The bar uses native Liquid Glass on macOS 26 and standard system materials on macOS 14 and 15. It follows Light and Dark appearances, Reduce Motion, and Reduce Transparency. VoiceOver announces session changes. Choose a short timer if you rely on keyboard navigation.
+
+[Watch the demo](KeyStill.gif) · [Keyboard access and privacy](Privacy.md) · [Back to KeyStill](../README.md)
