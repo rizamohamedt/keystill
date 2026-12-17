@@ -53,4 +53,19 @@ struct KeyboardFilterTests {
             #expect(!session.suppresses(.flagsChanged, now: start))
         }
     }
+
+    @Test func aBurstOfKeysProducesOnePulsePerTenthOfASecond() async {
+        var pulses = 0
+        let policy = KeyboardFilter.Session(
+            deadline: start + .seconds(30), onPress: { pulses += 1 }, onInterruption: {}
+        )
+        for ms in [0, 1, 15, 87, 99, 100, 101] {
+            #expect(policy.suppresses(.keyDown, now: start + .milliseconds(ms)))
+        }
+        #expect(policy.suppresses(.keyUp, now: start + .milliseconds(210)))
+        #expect(!policy.suppresses(.keyDown, now: start + .seconds(30)))
+        let limit = ContinuousClock.now + .seconds(2)
+        while pulses < 2 && ContinuousClock.now < limit { await Task.yield() }
+        #expect(pulses == 2)
+    }
 }
