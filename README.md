@@ -9,6 +9,7 @@ Your mouse and trackpad keep working. The keys come back automatically.</p>
 
 <p align="center">
   <a href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><strong>Download for Mac</strong></a> &nbsp; · &nbsp;
+  <a href="Docs/Setup.md">Setup guide</a> &nbsp; · &nbsp;
   <a href="https://github.com/rizamohamedt/keystill/releases">Release notes</a> &nbsp; · &nbsp;
   <a href="#build-from-source">Build from source</a>
 </p>
@@ -22,18 +23,15 @@ Your mouse and trackpad keep working. The keys come back automatically.</p>
 
 <p align="center">macOS 14+ &nbsp; · &nbsp; Apple silicon and Intel &nbsp; · &nbsp; MIT license</p>
 
-## First clean
+## Get started
 
-1. Open the [disk image](https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg), drag **KeyStill** to **Applications**, and open it from there.
-2. Click the keyboard in the menu bar. Choose **30s**, **1m**, or **2m**, then click **Start**.
-3. On first use, choose **Open Settings** and enable **KeyStill** in **Privacy & Security → Accessibility**. If it’s missing, use **+** to add KeyStill from Applications. Return to the bar and click **Start** again.
-4. Wait for **Keyboard paused** before cleaning. Click **Stop** with your mouse or trackpad to finish early, or let the timer run out.
+1. [Download KeyStill.dmg](https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg). Drag **KeyStill** to **Applications** and open it there.
+2. Click **Start → Open Settings**. Enable **KeyStill** in **Privacy & Security → Accessibility**.
+3. Choose **30s**, **1m**, or **2m** and click **Start**. Wait for **Keyboard paused**. Click **Stop** to finish early, or let the timer run out.
+
+The download is ad hoc signed and unnotarized. If macOS blocks the first launch, see the [illustrated setup guide](Docs/Setup.md) and [Apple’s guidance](https://support.apple.com/en-us/102445).
 
 **Keep clear of Touch ID, power, and dedicated lock keys.** macOS can handle those outside the keyboard filter. KeyStill pauses ordinary keyboard input across the current session, including external keyboards and keyboard shortcuts. Choose a short timer if you rely on keyboard navigation.
-
-### Opening the download
-
-The public build is ad hoc signed and has not been notarized by Apple. If macOS blocks launch because it cannot verify the developer, review [Apple’s guidance on opening apps](https://support.apple.com/en-us/102445). Only if you trust the download, use **Open Anyway** in **System Settings → Privacy & Security**. You can also build your own copy below.
 
 ## At a glance
 
