@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/rizamohamedt/keystill/releases/latest/download/KeyStill.dmg"><img src="Docs/Download.svg" width="230" alt="download keystill for macos"></a>
   <br>
-  <sub>macos 14+ &nbsp; · &nbsp; apple silicon and intel &nbsp; · &nbsp; <a href="https://github.com/rizamohamedt/keystill/releases/latest">release notes</a></sub>
+  <sub>macos 14+ &nbsp; · &nbsp; apple silicon and intel &nbsp; · &nbsp; <a href="https://rizamohamedt.github.io/keystill/">website</a> &nbsp; · &nbsp; <a href="https://github.com/rizamohamedt/keystill/releases/latest">release notes</a></sub>
 </p>
 
 <p align="center">

@@ -22,6 +22,12 @@ Run `./Scripts/package.sh` to build the app and verify `dist/KeyStill.dmg`. Inst
 
 The layered [Icon Composer file](../Resources/KeyStill.icon) ships with the project. Run `swift Scripts/DrawIcon.swift` from the repository root to regenerate the artwork.
 
+## Website
+
+The [KeyStill website](https://rizamohamedt.github.io/keystill/) lives in [site](../site). Preview it with `python3 -m http.server 8080 --bind 127.0.0.1 --directory site` and open [localhost](http://127.0.0.1:8080/).
+
+Run `python3 Scripts/check-site.py` and `node --check site/demo.js` from the repository root. The [Website workflow](../.github/workflows/pages.yml) runs these checks on pull requests that touch the site and publishes changes from `main` to GitHub Pages.
+
 ## Contributing
 
 [Report a bug](https://github.com/rizamohamedt/keystill/issues/new?template=bug.yml) with your macOS version, Mac model, keyboard type, and the steps to reproduce it. For filter changes, include a test that covers when keyboard input resumes.
